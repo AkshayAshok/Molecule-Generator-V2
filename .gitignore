@@ -53,3 +53,7 @@ transformer_decoder_*.pth
 # Environment / secrets
 *.env
 .env.*
+
+
+mappings.json
+latent_vectors.json
